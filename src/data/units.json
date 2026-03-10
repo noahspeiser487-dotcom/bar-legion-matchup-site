@@ -1,0 +1,2894 @@
+{
+  "generatedAt": "2026-03-10T18:28:30.961Z",
+  "source": {
+    "legionRepo": "yichii/Legion-Wiki",
+    "armadaSite": "beyondallreason.info"
+  },
+  "armadaUnits": [
+    {
+      "slug": "armflea",
+      "name": "Tick",
+      "role": "Fast Scout Bot",
+      "category": "bots"
+    },
+    {
+      "slug": "armpw",
+      "name": "Pawn",
+      "role": "Fast Infantry Bot",
+      "category": "bots"
+    },
+    {
+      "slug": "armck",
+      "name": "Construction Bot",
+      "role": "Tech 1 Constructor",
+      "category": "bots"
+    },
+    {
+      "slug": "armrock",
+      "name": "Rocketeer",
+      "role": "Rocket Bot - good vs. static defenses",
+      "category": "bots"
+    },
+    {
+      "slug": "armjeth",
+      "name": "Crossbow",
+      "role": "Amphibious Anti-air Bot",
+      "category": "bots"
+    },
+    {
+      "slug": "armham",
+      "name": "Mace",
+      "role": "Light Plasma Bot",
+      "category": "bots"
+    },
+    {
+      "slug": "armrectr",
+      "name": "Lazarus",
+      "role": "Stealthy Rez / Repair / Reclaim Bot",
+      "category": "bots"
+    },
+    {
+      "slug": "armwar",
+      "name": "Centurion",
+      "role": "Anti-Swarm Bot",
+      "category": "bots"
+    },
+    {
+      "slug": "armcom",
+      "name": "Armada Commander",
+      "role": "Commander",
+      "category": "bots"
+    },
+    {
+      "slug": "armvader",
+      "name": "Tumbleweed",
+      "role": "Amphibious Rolling Bomb",
+      "category": "bots"
+    },
+    {
+      "slug": "armaser",
+      "name": "Smuggler",
+      "role": "Radar Jammer Bot",
+      "category": "bots"
+    },
+    {
+      "slug": "armmark",
+      "name": "Compass",
+      "role": "Radar Bot",
+      "category": "bots"
+    },
+    {
+      "slug": "armspy",
+      "name": "Ghost",
+      "role": "Radar-Invisible Spy Bot",
+      "category": "bots"
+    },
+    {
+      "slug": "armfast",
+      "name": "Sprinter",
+      "role": "Fast Raider Bot",
+      "category": "bots"
+    },
+    {
+      "slug": "armfark",
+      "name": "Butler",
+      "role": "Fast Assist / Repair Bot",
+      "category": "bots"
+    },
+    {
+      "slug": "armspid",
+      "name": "Webber",
+      "role": "All-Terrain EMP and Reclaiming Spider",
+      "category": "bots"
+    },
+    {
+      "slug": "armamph",
+      "name": "Platypus",
+      "role": "Amphibious Bot",
+      "category": "bots"
+    },
+    {
+      "slug": "armfido",
+      "name": "Hound",
+      "role": "Mortar / Skirmish Bot",
+      "category": "bots"
+    },
+    {
+      "slug": "armzeus",
+      "name": "Welder",
+      "role": "Assault Bot",
+      "category": "bots"
+    },
+    {
+      "slug": "armsptk",
+      "name": "Recluse",
+      "role": "All-Terrain Rocket Spider",
+      "category": "bots"
+    },
+    {
+      "slug": "armack",
+      "name": "Advanced Construction Bot",
+      "role": "Tech 2 Constructor",
+      "category": "bots"
+    },
+    {
+      "slug": "armaak",
+      "name": "Archangel",
+      "role": "Advanced Amphibious Anti-Air Bot",
+      "category": "bots"
+    },
+    {
+      "slug": "armmav",
+      "name": "Gunslinger",
+      "role": "Skirmish Bot. Auto-Repair. Range increases with experience",
+      "category": "bots"
+    },
+    {
+      "slug": "armsnipe",
+      "name": "Sharpshooter",
+      "role": "Sniper Bot",
+      "category": "bots"
+    },
+    {
+      "slug": "armdecom",
+      "name": "Commander",
+      "role": "Decoy Commander",
+      "category": "bots"
+    },
+    {
+      "slug": "armscab",
+      "name": "Umbrella",
+      "role": "Mobile All-Terrain Anti-Nuke",
+      "category": "bots"
+    },
+    {
+      "slug": "armfboy",
+      "name": "Fatboy",
+      "role": "Heavy Plasma Bot",
+      "category": "bots"
+    },
+    {
+      "slug": "armmar",
+      "name": "Marauder",
+      "role": "Amphibious Assault Mech",
+      "category": "bots"
+    },
+    {
+      "slug": "armvang",
+      "name": "Vanguard",
+      "role": "All-Terrain Heavy Plasma Cannon",
+      "category": "bots"
+    },
+    {
+      "slug": "armraz",
+      "name": "Razorback",
+      "role": "Battle Mech",
+      "category": "bots"
+    },
+    {
+      "slug": "armbanth",
+      "name": "Titan",
+      "role": "Assault Mech",
+      "category": "bots"
+    }
+  ],
+  "legionUnits": [
+    {
+      "name": "Ballista",
+      "slug": "leg-med-rocket-bot",
+      "type": "Bots",
+      "shortRole": "Medium Rocket Bot",
+      "description": "**The Ballista** is a medium-range rocket bot built for sustained damage and fire support. With solid health and excellent range, it’s ideal for wearing down enemy frontlines or punishing static defenses from safety.\n\nThough slow and vulnerable if caught alone, Ballistas shine when positioned behind tanks or choke points. Their ranged pressure forces enemy movement and enables Legion to take favorable engagements.\n\n**Best used for:** Mid-line pressure, support fire, ranged standoffs  \n**Avoid:** Being flanked or rushed — always keep them covered\n",
+      "image": "/images/units/leg-med-rocket-bot.png",
+      "dps": 45,
+      "health": 900,
+      "speed": 44,
+      "range": 460,
+      "techLevel": 1,
+      "weapons": "Rockets",
+      "counters": {
+        "strong": [
+          {
+            "slug": "armzeus",
+            "name": "Welder",
+            "role": "Assault Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfboy",
+            "name": "Fatboy",
+            "role": "Heavy Plasma Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armmar",
+            "name": "Marauder",
+            "role": "Amphibious Assault Mech",
+            "category": "bots"
+          },
+          {
+            "slug": "armvang",
+            "name": "Vanguard",
+            "role": "All-Terrain Heavy Plasma Cannon",
+            "category": "bots"
+          },
+          {
+            "slug": "armbanth",
+            "name": "Titan",
+            "role": "Assault Mech",
+            "category": "bots"
+          }
+        ],
+        "weak": [
+          {
+            "slug": "armflea",
+            "name": "Tick",
+            "role": "Fast Scout Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armpw",
+            "name": "Pawn",
+            "role": "Fast Infantry Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfast",
+            "name": "Sprinter",
+            "role": "Fast Raider Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfark",
+            "name": "Butler",
+            "role": "Fast Assist / Repair Bot",
+            "category": "bots"
+          }
+        ],
+        "note": "Range-Control ist stark, aber fragile Skirmisher kippen bei Flanks."
+      }
+    },
+    {
+      "name": "Goblin",
+      "slug": "leg-skirmish-bot",
+      "type": "Bots",
+      "shortRole": "Skirmish Bot",
+      "description": "**The Goblin** is a fast, low-cost skirmish bot designed to harass, scout, and chip away at enemy forces. Armed with a rapid-fire machine gun and boasting high mobility, it excels at hit-and-run tactics and early map control.\n\nWhile fragile on its own, Goblins become lethal in packs — swarming slow targets, pressuring expansions, or delaying tech paths. Their excellent vision also makes them great at spotting ambushes or guiding artillery.\n\n**Best used for:** Early map control, raiding constructors, light harassment  \n**Avoid:** Heavy turrets, AoE, or direct 1v1s with tanky units\n",
+      "image": "/images/units/leg-skirmish-bot.png",
+      "dps": 26,
+      "health": 200,
+      "speed": 75,
+      "range": 261,
+      "techLevel": 1,
+      "weapons": "Rapid-fire Machine Gun",
+      "counters": {
+        "strong": [
+          {
+            "slug": "armck",
+            "name": "Construction Bot",
+            "role": "Tech 1 Constructor",
+            "category": "bots"
+          },
+          {
+            "slug": "armaser",
+            "name": "Smuggler",
+            "role": "Radar Jammer Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armmark",
+            "name": "Compass",
+            "role": "Radar Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armspy",
+            "name": "Ghost",
+            "role": "Radar-Invisible Spy Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armack",
+            "name": "Advanced Construction Bot",
+            "role": "Tech 2 Constructor",
+            "category": "bots"
+          }
+        ],
+        "weak": [
+          {
+            "slug": "armwar",
+            "name": "Centurion",
+            "role": "Anti-Swarm Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armzeus",
+            "name": "Welder",
+            "role": "Assault Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfboy",
+            "name": "Fatboy",
+            "role": "Heavy Plasma Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armmar",
+            "name": "Marauder",
+            "role": "Amphibious Assault Mech",
+            "category": "bots"
+          },
+          {
+            "slug": "armvang",
+            "name": "Vanguard",
+            "role": "All-Terrain Heavy Plasma Cannon",
+            "category": "bots"
+          }
+        ],
+        "note": "Tempo gewinnt Trades gegen Support-Units, verliert aber bei frontalem DPS-Check."
+      }
+    },
+    {
+      "name": "Karkinos",
+      "slug": "leg-med-dual-weapon-infantry-bot",
+      "type": "Bots",
+      "shortRole": "Medium Dual-Weapon Infantry Bot",
+      "description": "**The Karkinos** is a brutal mid-tier assault bot armed with both a focused heat ray and a wide-angle shotgun, making it devastating in close-range brawls. Its high health pool and exceptional DPS allow it to anchor frontal pushes or crack defensive positions.\n\nDesigned to punish overextended units or break through light fortifications, the Karkinos thrives when paired with support fire or swarm distractions. Its only weakness is its slower speed — get it into the fight, and it will handle the rest.\n\n**Best used for:** Close-quarters brawling, assaulting positions, tank cracking  \n**Avoid:** Being kited, long-range fights, open retreats\n",
+      "image": "/images/units/leg-med-dual-weapon-infantry-bot.png",
+      "dps": 160,
+      "health": 1725,
+      "speed": 42,
+      "range": 360,
+      "techLevel": 1,
+      "weapons": "Light Ground-to-Ground Heat Ray\nMedium Shotgun\n",
+      "counters": {
+        "strong": [
+          {
+            "slug": "armham",
+            "name": "Mace",
+            "role": "Light Plasma Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfast",
+            "name": "Sprinter",
+            "role": "Fast Raider Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfido",
+            "name": "Hound",
+            "role": "Mortar / Skirmish Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armmav",
+            "name": "Gunslinger",
+            "role": "Skirmish Bot. Auto-Repair. Range increases with experience",
+            "category": "bots"
+          }
+        ],
+        "weak": [
+          {
+            "slug": "armrock",
+            "name": "Rocketeer",
+            "role": "Rocket Bot - good vs. static defenses",
+            "category": "bots"
+          },
+          {
+            "slug": "armsptk",
+            "name": "Recluse",
+            "role": "All-Terrain Rocket Spider",
+            "category": "bots"
+          },
+          {
+            "slug": "armsnipe",
+            "name": "Sharpshooter",
+            "role": "Sniper Bot",
+            "category": "bots"
+          }
+        ],
+        "note": "Tankige Frontline drückt Raum, wird aber von Range und Burst gekitet."
+      }
+    },
+    {
+      "name": "Phobos",
+      "slug": "leg-fast-assault-bot",
+      "type": "Bots",
+      "shortRole": "Fast Assault Bot",
+      "description": "**The Phobos** is a lightning-fast assault bot designed to overwhelm enemies with speed and brutal close-range firepower. Armed with a high-damage gauss cannon and boasting top-tier mobility, it excels at ambushing fragile targets, chasing down retreating units, and diving into exposed backlines.\n\nWhile it can’t withstand prolonged engagements or heavy turret fire, its hit-and-run potential is unmatched at the T1 stage. Use Phobos squads to fracture enemy formations, disrupt artillery lines, or pounce on overextended constructors.\n\n**Best used for:** Ambushing soft targets, diving rearlines, flanking static defenses  \n**Avoid:** Getting bogged down in sustained fights or caught in AoE fire\n",
+      "image": "/images/units/leg-fast-assault-bot.png",
+      "dps": 107,
+      "health": 750,
+      "speed": 90,
+      "range": 180,
+      "techLevel": 1,
+      "weapons": "Close-Quarters Ground-to-Ground Gauss-Cannon",
+      "counters": {
+        "strong": [
+          {
+            "slug": "armck",
+            "name": "Construction Bot",
+            "role": "Tech 1 Constructor",
+            "category": "bots"
+          },
+          {
+            "slug": "armaser",
+            "name": "Smuggler",
+            "role": "Radar Jammer Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armmark",
+            "name": "Compass",
+            "role": "Radar Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armspy",
+            "name": "Ghost",
+            "role": "Radar-Invisible Spy Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armack",
+            "name": "Advanced Construction Bot",
+            "role": "Tech 2 Constructor",
+            "category": "bots"
+          }
+        ],
+        "weak": [
+          {
+            "slug": "armwar",
+            "name": "Centurion",
+            "role": "Anti-Swarm Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armzeus",
+            "name": "Welder",
+            "role": "Assault Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfboy",
+            "name": "Fatboy",
+            "role": "Heavy Plasma Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armmar",
+            "name": "Marauder",
+            "role": "Amphibious Assault Mech",
+            "category": "bots"
+          },
+          {
+            "slug": "armvang",
+            "name": "Vanguard",
+            "role": "All-Terrain Heavy Plasma Cannon",
+            "category": "bots"
+          }
+        ],
+        "note": "Tempo gewinnt Trades gegen Support-Units, verliert aber bei frontalem DPS-Check."
+      }
+    },
+    {
+      "name": "Satyr",
+      "slug": "leg-light-plasma-bot",
+      "type": "Bots",
+      "shortRole": "Light Plasma Bot",
+      "description": "**The Satyr** is a dependable light plasma bot that excels in large numbers. With solid range and a forward-firing plasma cannon, it forms the backbone of Legion’s early ground forces, capable of trading well against most T1 threats.\n\nWhile not specialized in any one area, the Satyr’s low cost, decent health, and scalable damage output make it ideal for area control, reinforcement waves, and attrition-based skirmishes. Leave no battlefield without a few Satyrs in the mix.\n\n**Best used for:** Main battle line, early swarm tactics, pushing unsupported flanks  \n**Avoid:** AoE damage, bottlenecks, fighting without numbers\n",
+      "image": "/images/units/leg-light-plasma-bot.png",
+      "dps": 45,
+      "health": 550,
+      "speed": 51,
+      "range": 400,
+      "techLevel": 1,
+      "weapons": "Forward Plasma Cannon",
+      "counters": {
+        "strong": [
+          {
+            "slug": "armzeus",
+            "name": "Welder",
+            "role": "Assault Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfboy",
+            "name": "Fatboy",
+            "role": "Heavy Plasma Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armmar",
+            "name": "Marauder",
+            "role": "Amphibious Assault Mech",
+            "category": "bots"
+          },
+          {
+            "slug": "armvang",
+            "name": "Vanguard",
+            "role": "All-Terrain Heavy Plasma Cannon",
+            "category": "bots"
+          },
+          {
+            "slug": "armbanth",
+            "name": "Titan",
+            "role": "Assault Mech",
+            "category": "bots"
+          }
+        ],
+        "weak": [
+          {
+            "slug": "armflea",
+            "name": "Tick",
+            "role": "Fast Scout Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armpw",
+            "name": "Pawn",
+            "role": "Fast Infantry Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfast",
+            "name": "Sprinter",
+            "role": "Fast Raider Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfark",
+            "name": "Butler",
+            "role": "Fast Assist / Repair Bot",
+            "category": "bots"
+          }
+        ],
+        "note": "Range-Control ist stark, aber fragile Skirmisher kippen bei Flanks."
+      }
+    },
+    {
+      "name": "Toxotai",
+      "slug": "leg-amph-antiair-bot",
+      "type": "Bots",
+      "shortRole": "Amphibious Anti-Air Bot",
+      "description": "**The Toxotai** is a mobile amphibious anti-air bot armed with a high-range salvo missile launcher. Capable of defending both land and water units, it’s crucial for fending off early air raids, gunships, and bombers during tech transitions or expansion phases.\n\nWhile not effective against ground targets, the Toxotai’s strong AA coverage and amphibious mobility make it an auto-include in any mixed Legion force. Be sure to include at least one in every army group to avoid surprise air losses.\n\n**Best used for:** Anti-air screens, defending naval or land armies, escorting constructors  \n**Avoid:** Ground combat — this unit cannot attack ground targets\n",
+      "image": "/images/units/leg-amph-antiair-bot.png",
+      "dps": 55,
+      "health": 610,
+      "speed": 55,
+      "range": 760,
+      "techLevel": 1,
+      "weapons": "Advanced Ground-to-Air Salvo Missle Launcher",
+      "counters": {
+        "strong": [
+          {
+            "slug": "armjeth",
+            "name": "Crossbow",
+            "role": "Amphibious Anti-air Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armrectr",
+            "name": "Lazarus",
+            "role": "Stealthy Rez / Repair / Reclaim Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfark",
+            "name": "Butler",
+            "role": "Fast Assist / Repair Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armaak",
+            "name": "Archangel",
+            "role": "Advanced Amphibious Anti-Air Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armmav",
+            "name": "Gunslinger",
+            "role": "Skirmish Bot. Auto-Repair. Range increases with experience",
+            "category": "bots"
+          }
+        ],
+        "weak": [
+          {
+            "slug": "armflea",
+            "name": "Tick",
+            "role": "Fast Scout Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armpw",
+            "name": "Pawn",
+            "role": "Fast Infantry Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armrock",
+            "name": "Rocketeer",
+            "role": "Rocket Bot - good vs. static defenses",
+            "category": "bots"
+          },
+          {
+            "slug": "armjeth",
+            "name": "Crossbow",
+            "role": "Amphibious Anti-air Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armham",
+            "name": "Mace",
+            "role": "Light Plasma Bot",
+            "category": "bots"
+          }
+        ],
+        "note": "Reine AA-Units nur bauen, wenn Air wirklich gespielt wird."
+      }
+    },
+    {
+      "name": "Alaris",
+      "slug": "leg-fast-assault-tank",
+      "type": "Vehicles",
+      "shortRole": "Fast Assault Tank",
+      "description": "**The Alaris** is a lightning-fast assault tank built for early-game harassment and flanking. Armed with a short-range Gauss cannon, it excels at quickly closing the distance and hitting soft targets before retreating.\n\nIts low health and limited range make it poorly suited for direct engagements, but its speed allows it to bypass enemy lines, chase down raiders, or snipe unprotected constructors and energy infrastructure.\n\n**Best used for:** Harassment, map control, constructor hunting  \n**Avoid:** Prolonged fights, defenses, high-DPS frontline units\n",
+      "image": "/images/units/leg-fast-assault-tank.png",
+      "dps": 33,
+      "health": 425,
+      "speed": 102,
+      "range": 210,
+      "techLevel": 1,
+      "weapons": "Close-quarters Ground to Ground Gauss-cannon",
+      "counters": {
+        "strong": [
+          {
+            "slug": "armck",
+            "name": "Construction Bot",
+            "role": "Tech 1 Constructor",
+            "category": "bots"
+          },
+          {
+            "slug": "armaser",
+            "name": "Smuggler",
+            "role": "Radar Jammer Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armmark",
+            "name": "Compass",
+            "role": "Radar Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armspy",
+            "name": "Ghost",
+            "role": "Radar-Invisible Spy Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armack",
+            "name": "Advanced Construction Bot",
+            "role": "Tech 2 Constructor",
+            "category": "bots"
+          }
+        ],
+        "weak": [
+          {
+            "slug": "armwar",
+            "name": "Centurion",
+            "role": "Anti-Swarm Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armzeus",
+            "name": "Welder",
+            "role": "Assault Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfboy",
+            "name": "Fatboy",
+            "role": "Heavy Plasma Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armmar",
+            "name": "Marauder",
+            "role": "Amphibious Assault Mech",
+            "category": "bots"
+          },
+          {
+            "slug": "armvang",
+            "name": "Vanguard",
+            "role": "All-Terrain Heavy Plasma Cannon",
+            "category": "bots"
+          }
+        ],
+        "note": "Tempo gewinnt Trades gegen Support-Units, verliert aber bei frontalem DPS-Check."
+      }
+    },
+    {
+      "name": "Barrage",
+      "slug": "leg-napalm-artillery",
+      "type": "Vehicles",
+      "shortRole": "Napalm Artillery",
+      "description": "**The Barrage** is a fire-based artillery unit that launches slow but devastating napalm shells, designed to control space and wear down enemy forces over time. While its direct damage is low, the lingering fire effect can zone out choke points, force unit displacement, and punish static defenses.\n\nWith a high health pool for an artillery piece, the Barrage can withstand light fire while supporting frontal pushes — but it requires protection and positioning to truly shine.\n\n**Best used for:** Area denial, choke control, supporting frontal assaults  \n**Avoid:** Direct engagements, mobile skirmishers, fast raiders\n",
+      "image": "/images/units/leg-napalm-artillery.png",
+      "dps": 9,
+      "health": 1500,
+      "speed": 41,
+      "range": 535,
+      "techLevel": 1,
+      "weapons": "Heavy Cannon",
+      "counters": {
+        "strong": [
+          {
+            "slug": "armck",
+            "name": "Construction Bot",
+            "role": "Tech 1 Constructor",
+            "category": "bots"
+          },
+          {
+            "slug": "armaser",
+            "name": "Smuggler",
+            "role": "Radar Jammer Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armmark",
+            "name": "Compass",
+            "role": "Radar Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armspy",
+            "name": "Ghost",
+            "role": "Radar-Invisible Spy Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armack",
+            "name": "Advanced Construction Bot",
+            "role": "Tech 2 Constructor",
+            "category": "bots"
+          }
+        ],
+        "weak": [
+          {
+            "slug": "armwar",
+            "name": "Centurion",
+            "role": "Anti-Swarm Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armzeus",
+            "name": "Welder",
+            "role": "Assault Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfboy",
+            "name": "Fatboy",
+            "role": "Heavy Plasma Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armmar",
+            "name": "Marauder",
+            "role": "Amphibious Assault Mech",
+            "category": "bots"
+          },
+          {
+            "slug": "armvang",
+            "name": "Vanguard",
+            "role": "All-Terrain Heavy Plasma Cannon",
+            "category": "bots"
+          }
+        ],
+        "note": "Tempo gewinnt Trades gegen Support-Units, verliert aber bei frontalem DPS-Check."
+      }
+    },
+    {
+      "name": "Cetus",
+      "slug": "leg-light-amphibious-tank",
+      "type": "Vehicles",
+      "shortRole": "Light Amphibious Tank",
+      "description": "**The Cetus** is a light amphibious tank capable of engaging enemies on both land and water. Equipped with a mid-powered Gauss cannon and high sight range, it excels at forward scouting, shoreline skirmishes, and harassment across varied terrain.\n\nWhile not heavily armored, its balanced stats and amphibious capability make it a flexible unit for mixed-map control. Use it to pressure water expansions, flank coastal defenses, or screen for heavier ground units.\n\n**Best used for:** Shoreline raids, amphibious pushes, flexible map control  \n**Avoid:** Overextending into high-DPS or massed enemy forces\n",
+      "image": "/images/units/leg-light-amphibious-tank.png",
+      "dps": 77,
+      "health": 1340,
+      "speed": 63,
+      "range": 305,
+      "techLevel": 1,
+      "weapons": "Light Close-quarters Gauss Cannon",
+      "counters": {
+        "strong": [
+          {
+            "slug": "armck",
+            "name": "Construction Bot",
+            "role": "Tech 1 Constructor",
+            "category": "bots"
+          },
+          {
+            "slug": "armaser",
+            "name": "Smuggler",
+            "role": "Radar Jammer Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armmark",
+            "name": "Compass",
+            "role": "Radar Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armspy",
+            "name": "Ghost",
+            "role": "Radar-Invisible Spy Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armack",
+            "name": "Advanced Construction Bot",
+            "role": "Tech 2 Constructor",
+            "category": "bots"
+          }
+        ],
+        "weak": [
+          {
+            "slug": "armwar",
+            "name": "Centurion",
+            "role": "Anti-Swarm Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armzeus",
+            "name": "Welder",
+            "role": "Assault Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfboy",
+            "name": "Fatboy",
+            "role": "Heavy Plasma Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armmar",
+            "name": "Marauder",
+            "role": "Amphibious Assault Mech",
+            "category": "bots"
+          },
+          {
+            "slug": "armvang",
+            "name": "Vanguard",
+            "role": "All-Terrain Heavy Plasma Cannon",
+            "category": "bots"
+          }
+        ],
+        "note": "Tempo gewinnt Trades gegen Support-Units, verliert aber bei frontalem DPS-Check."
+      }
+    },
+    {
+      "name": "Decurion",
+      "slug": "leg-armored-assault-tank",
+      "type": "Vehicles",
+      "shortRole": "Armored Assault Tank",
+      "description": "**The Decurion** is a durable frontline assault tank designed to punch through enemy lines with sustained firepower. Armed with a rapid-fire machine gun, it excels at mowing down light targets and holding ground under pressure.\n\nIn early skirmishes, the Decurion can spearhead attacks or soak up fire while lighter Legion units deal damage from behind. Its high health pool makes it ideal for drawing turret fire and surviving longer in drawn-out engagements.\n\n**Best deployed with:** Hoplites, mobile AA  \n**Avoid:** Overextending, long-range skirmishers\n",
+      "image": "/images/units/leg-armored-assault-tank.png",
+      "dps": 180,
+      "health": 2550,
+      "speed": 45,
+      "range": 381,
+      "techLevel": 1,
+      "weapons": "Rapid-fire Machine Gun",
+      "counters": {
+        "strong": [
+          {
+            "slug": "armzeus",
+            "name": "Welder",
+            "role": "Assault Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfboy",
+            "name": "Fatboy",
+            "role": "Heavy Plasma Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armmar",
+            "name": "Marauder",
+            "role": "Amphibious Assault Mech",
+            "category": "bots"
+          },
+          {
+            "slug": "armvang",
+            "name": "Vanguard",
+            "role": "All-Terrain Heavy Plasma Cannon",
+            "category": "bots"
+          },
+          {
+            "slug": "armbanth",
+            "name": "Titan",
+            "role": "Assault Mech",
+            "category": "bots"
+          }
+        ],
+        "weak": [
+          {
+            "slug": "armflea",
+            "name": "Tick",
+            "role": "Fast Scout Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armpw",
+            "name": "Pawn",
+            "role": "Fast Infantry Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfast",
+            "name": "Sprinter",
+            "role": "Fast Raider Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfark",
+            "name": "Butler",
+            "role": "Fast Assist / Repair Bot",
+            "category": "bots"
+          }
+        ],
+        "note": "Range-Control ist stark, aber fragile Skirmisher kippen bei Flanks."
+      }
+    },
+    {
+      "name": "Helios",
+      "slug": "leg-skirmisher-tank",
+      "type": "Vehicles",
+      "shortRole": "Skirmisher Tank",
+      "description": "**The Helios** is a fast skirmisher tank equipped with a focused heat ray, ideal for dancing at mid-range and wearing down enemy forces from a safe distance. Its damage output ramps up under sustained fire, rewarding smart positioning and target selection.\n\nWhile not durable enough for frontline brawls, the Helios shines when used to kite heavier units, support assault pushes, or pick off light targets. Its mobility allows it to reposition quickly, making it difficult to pin down.\n\n**Best used for:** Mid-range harassment, support fire, kiting slow units  \n**Avoid:** Close-range duels, massed high-DPS fire\n",
+      "image": "/images/units/leg-skirmisher-tank.png",
+      "dps": null,
+      "health": 800,
+      "speed": 69,
+      "range": 330,
+      "techLevel": 1,
+      "weapons": "Light Ground to Ground Heat Ray",
+      "counters": {
+        "strong": [
+          {
+            "slug": "armck",
+            "name": "Construction Bot",
+            "role": "Tech 1 Constructor",
+            "category": "bots"
+          },
+          {
+            "slug": "armaser",
+            "name": "Smuggler",
+            "role": "Radar Jammer Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armmark",
+            "name": "Compass",
+            "role": "Radar Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armspy",
+            "name": "Ghost",
+            "role": "Radar-Invisible Spy Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armack",
+            "name": "Advanced Construction Bot",
+            "role": "Tech 2 Constructor",
+            "category": "bots"
+          }
+        ],
+        "weak": [
+          {
+            "slug": "armwar",
+            "name": "Centurion",
+            "role": "Anti-Swarm Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armzeus",
+            "name": "Welder",
+            "role": "Assault Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfboy",
+            "name": "Fatboy",
+            "role": "Heavy Plasma Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armmar",
+            "name": "Marauder",
+            "role": "Amphibious Assault Mech",
+            "category": "bots"
+          },
+          {
+            "slug": "armvang",
+            "name": "Vanguard",
+            "role": "All-Terrain Heavy Plasma Cannon",
+            "category": "bots"
+          }
+        ],
+        "note": "Tempo gewinnt Trades gegen Support-Units, verliert aber bei frontalem DPS-Check."
+      }
+    },
+    {
+      "name": "Lance",
+      "slug": "leg-long-range-skirmisher",
+      "type": "Vehicles",
+      "shortRole": "Long Range Skirmisher",
+      "description": "**The Lance** is a long-range skirmisher armed with a precision railgun, designed to chip away at enemies from a safe distance. With excellent vision and a reach that exceeds most T1 units, the Lance excels at softening up enemy forces before they can retaliate.\n\nThough its DPS is modest and it lacks burst potential, it thrives when protected by frontliners or used from high ground. Use it to zone choke points, outrange enemy static defenses, or punish slow-moving assaults.\n\n**Best used for:** Long-range poke, fire support, safe pressure  \n**Avoid:** Close-range combat, being left unsupported\n",
+      "image": "/images/units/leg-long-range-skirmisher.png",
+      "dps": 25,
+      "health": 1100,
+      "speed": 47,
+      "range": 648,
+      "techLevel": 1,
+      "weapons": "Railgun",
+      "counters": {
+        "strong": [
+          {
+            "slug": "armzeus",
+            "name": "Welder",
+            "role": "Assault Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfboy",
+            "name": "Fatboy",
+            "role": "Heavy Plasma Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armmar",
+            "name": "Marauder",
+            "role": "Amphibious Assault Mech",
+            "category": "bots"
+          },
+          {
+            "slug": "armvang",
+            "name": "Vanguard",
+            "role": "All-Terrain Heavy Plasma Cannon",
+            "category": "bots"
+          },
+          {
+            "slug": "armbanth",
+            "name": "Titan",
+            "role": "Assault Mech",
+            "category": "bots"
+          }
+        ],
+        "weak": [
+          {
+            "slug": "armflea",
+            "name": "Tick",
+            "role": "Fast Scout Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armpw",
+            "name": "Pawn",
+            "role": "Fast Infantry Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfast",
+            "name": "Sprinter",
+            "role": "Fast Raider Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfark",
+            "name": "Butler",
+            "role": "Fast Assist / Repair Bot",
+            "category": "bots"
+          }
+        ],
+        "note": "Range-Control ist stark, aber fragile Skirmisher kippen bei Flanks."
+      }
+    },
+    {
+      "name": "Sapper",
+      "slug": "leg-stealthy-minelayer-vehicle",
+      "type": "Vehicles",
+      "shortRole": "Stealthy Minelayer / Minesweeper",
+      "description": "**The Sapper** is a stealth-enabled minelayer and minesweeper vehicle designed to control territory and disrupt enemy movement. It excels at creating hidden minefields to delay pushes, punish pathing, and defend vulnerable flanks or expansions.\n\nWhile its Seismic Charge is weak in direct combat, its true strength lies in its ability to set traps and detect or clear enemy mines. Use it preemptively to control choke points or defensively to slow down advancing forces.\n\n**Best used for:** Stealth minefields, area denial, anti-mine utility  \n**Avoid:** Frontline roles, direct engagements — it's not a fighter\n",
+      "image": "/images/units/leg-stealthy-minelayer-vehicle.png",
+      "dps": 5,
+      "health": 210,
+      "speed": 69,
+      "range": 220,
+      "techLevel": 1,
+      "weapons": "Seismic Charge",
+      "counters": {
+        "strong": [
+          {
+            "slug": "armck",
+            "name": "Construction Bot",
+            "role": "Tech 1 Constructor",
+            "category": "bots"
+          },
+          {
+            "slug": "armaser",
+            "name": "Smuggler",
+            "role": "Radar Jammer Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armmark",
+            "name": "Compass",
+            "role": "Radar Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armspy",
+            "name": "Ghost",
+            "role": "Radar-Invisible Spy Bot",
+            "category": "bots"
+          }
+        ],
+        "weak": [
+          {
+            "slug": "armwar",
+            "name": "Centurion",
+            "role": "Anti-Swarm Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armzeus",
+            "name": "Welder",
+            "role": "Assault Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfboy",
+            "name": "Fatboy",
+            "role": "Heavy Plasma Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armmar",
+            "name": "Marauder",
+            "role": "Amphibious Assault Mech",
+            "category": "bots"
+          }
+        ],
+        "note": "Solider Generalist: nach Map und Micro entscheiden."
+      }
+    },
+    {
+      "name": "Wheelie",
+      "slug": "leg-light-scout-vehicle",
+      "type": "Vehicles",
+      "shortRole": "Light Scout Vehicle",
+      "description": "**The Wheelie** is a lightning-fast recon vehicle built for early map control and intelligence gathering. With unmatched speed and a powerful sensor suite, it can quickly scout expansions, identify enemy positions, and bait units into ambushes.\n\nWhile lightly armed with a burst machine gun, its true value lies in its speed and sight range. Use it to disrupt early expansions, force overreactions, or screen for heavier Legion forces — just don't expect it to survive a direct encounter.\n\n**Best used for:** Scouting, harassment, vision control  \n**Avoid:** Any kind of sustained combat — it dies to everything\n",
+      "image": "/images/units/leg-light-scout-vehicle.png",
+      "dps": 26,
+      "health": 75,
+      "speed": 160,
+      "range": 160,
+      "techLevel": 1,
+      "weapons": "Burst-fire Machine Gun",
+      "counters": {
+        "strong": [
+          {
+            "slug": "armck",
+            "name": "Construction Bot",
+            "role": "Tech 1 Constructor",
+            "category": "bots"
+          },
+          {
+            "slug": "armaser",
+            "name": "Smuggler",
+            "role": "Radar Jammer Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armmark",
+            "name": "Compass",
+            "role": "Radar Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armspy",
+            "name": "Ghost",
+            "role": "Radar-Invisible Spy Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armack",
+            "name": "Advanced Construction Bot",
+            "role": "Tech 2 Constructor",
+            "category": "bots"
+          }
+        ],
+        "weak": [
+          {
+            "slug": "armwar",
+            "name": "Centurion",
+            "role": "Anti-Swarm Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armzeus",
+            "name": "Welder",
+            "role": "Assault Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfboy",
+            "name": "Fatboy",
+            "role": "Heavy Plasma Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armmar",
+            "name": "Marauder",
+            "role": "Amphibious Assault Mech",
+            "category": "bots"
+          },
+          {
+            "slug": "armvang",
+            "name": "Vanguard",
+            "role": "All-Terrain Heavy Plasma Cannon",
+            "category": "bots"
+          }
+        ],
+        "note": "Tempo gewinnt Trades gegen Support-Units, verliert aber bei frontalem DPS-Check."
+      }
+    },
+    {
+      "name": "Aquilon",
+      "slug": "leg-heavy-amphibious-anti-air-bot",
+      "type": "Bots",
+      "shortRole": "Heavy Amphibious Anti-Air Bot",
+      "description": "**The Aquilon** is a specialized heavy anti-air bot engineered for amphibious warfare. Outfitted with dual weapon systems—a rapid-fire gatling gun and a precise railgun—it can efficiently shred enemy aircraft in both land and water operations.\n\nWith excellent anti-air DPS and amphibious mobility, the Aquilon secures shorelines, escorts beachheads, and defends advancing forces against aerial harassment. However, its focus on air targets makes it vulnerable to ground threats without proper screening.\n\n**Best used for:** Clearing skies over land and water, escorting naval landings, anti-air coverage in contested zones  \n**Avoid:** Engaging ground units directly or straying too far from allied support\n",
+      "image": "/images/units/leg-heavy-amphibious-anti-air-bot.png",
+      "dps": 326,
+      "health": 1200,
+      "speed": 35,
+      "range": 485,
+      "techLevel": 2,
+      "weapons": "Medium Anti-Air Gatling Gun / Light Anti-Air Railgun",
+      "counters": {
+        "strong": [
+          {
+            "slug": "armjeth",
+            "name": "Crossbow",
+            "role": "Amphibious Anti-air Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armrectr",
+            "name": "Lazarus",
+            "role": "Stealthy Rez / Repair / Reclaim Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfark",
+            "name": "Butler",
+            "role": "Fast Assist / Repair Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armaak",
+            "name": "Archangel",
+            "role": "Advanced Amphibious Anti-Air Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armmav",
+            "name": "Gunslinger",
+            "role": "Skirmish Bot. Auto-Repair. Range increases with experience",
+            "category": "bots"
+          }
+        ],
+        "weak": [
+          {
+            "slug": "armflea",
+            "name": "Tick",
+            "role": "Fast Scout Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armpw",
+            "name": "Pawn",
+            "role": "Fast Infantry Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armrock",
+            "name": "Rocketeer",
+            "role": "Rocket Bot - good vs. static defenses",
+            "category": "bots"
+          },
+          {
+            "slug": "armjeth",
+            "name": "Crossbow",
+            "role": "Amphibious Anti-air Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armham",
+            "name": "Mace",
+            "role": "Light Plasma Bot",
+            "category": "bots"
+          }
+        ],
+        "note": "Reine AA-Units nur bauen, wenn Air wirklich gespielt wird."
+      }
+    },
+    {
+      "name": "Arquebus",
+      "slug": "leg-all-terrain-heavy-railgun",
+      "type": "Bots",
+      "shortRole": "All-Terrain Heavy Railgun",
+      "description": "**The Arquebus** is a long-range, all-terrain heavy weapon platform designed to pierce enemy armor with pinpoint railgun shots. With excellent range and high alpha damage, it excels at sniping key targets before they can respond, especially in rugged terrain where conventional vehicles struggle.\n\nIts tracked legs and stable firing platform let it maneuver across hills and cliffs while maintaining accuracy. However, its low fire rate and moderate durability mean it must be protected—think of it as mobile artillery with surgical intent.\n\n**Best used for:** Long-range fire support, punishing slow or exposed targets, terrain abuse  \n**Avoid:** Close-range brawls, leading charges, or unsupported deployment\n",
+      "image": "/images/units/leg-all-terrain-heavy-railgun.png",
+      "dps": 125,
+      "health": 2200,
+      "speed": 42,
+      "range": 848,
+      "techLevel": 2,
+      "weapons": "Railgun",
+      "counters": {
+        "strong": [
+          {
+            "slug": "armzeus",
+            "name": "Welder",
+            "role": "Assault Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfboy",
+            "name": "Fatboy",
+            "role": "Heavy Plasma Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armmar",
+            "name": "Marauder",
+            "role": "Amphibious Assault Mech",
+            "category": "bots"
+          },
+          {
+            "slug": "armvang",
+            "name": "Vanguard",
+            "role": "All-Terrain Heavy Plasma Cannon",
+            "category": "bots"
+          },
+          {
+            "slug": "armbanth",
+            "name": "Titan",
+            "role": "Assault Mech",
+            "category": "bots"
+          }
+        ],
+        "weak": [
+          {
+            "slug": "armflea",
+            "name": "Tick",
+            "role": "Fast Scout Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armpw",
+            "name": "Pawn",
+            "role": "Fast Infantry Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfast",
+            "name": "Sprinter",
+            "role": "Fast Raider Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfark",
+            "name": "Butler",
+            "role": "Fast Assist / Repair Bot",
+            "category": "bots"
+          }
+        ],
+        "note": "Range-Control ist stark, aber fragile Skirmisher kippen bei Flanks."
+      }
+    },
+    {
+      "name": "Belchar",
+      "slug": "leg-napalm-skirmish-bot",
+      "type": "Bots",
+      "shortRole": "Napalm / Skirmish Bot",
+      "description": "**The Belchar** is a fire-slinging skirmish bot engineered to control space and pressure formations with incendiary area denial. Equipped with a napalm cannon, it excels at flushing enemies from cover, disrupting light squads, and creating lasting fire zones that punish poor positioning.\n\nThough slower-firing and not suited for direct duels, its persistent burn damage makes it a powerful support unit when paired with frontline tanks or riot bots. The Belchar thrives when used to choke off retreat paths or saturate choke points with flame.\n\n**Best used for:** Zoning, crowd control, punishing clustered or static enemies  \n**Avoid:** Fighting alone, dueling heavy units, or chasing fast-moving targets\n",
+      "image": "/images/units/leg-napalm-skirmish-bot.png",
+      "dps": 22,
+      "health": 10000,
+      "speed": 60,
+      "range": 625,
+      "techLevel": 2,
+      "weapons": "Heavy Cannon",
+      "counters": {
+        "strong": [
+          {
+            "slug": "armck",
+            "name": "Construction Bot",
+            "role": "Tech 1 Constructor",
+            "category": "bots"
+          },
+          {
+            "slug": "armaser",
+            "name": "Smuggler",
+            "role": "Radar Jammer Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armmark",
+            "name": "Compass",
+            "role": "Radar Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armspy",
+            "name": "Ghost",
+            "role": "Radar-Invisible Spy Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armack",
+            "name": "Advanced Construction Bot",
+            "role": "Tech 2 Constructor",
+            "category": "bots"
+          }
+        ],
+        "weak": [
+          {
+            "slug": "armwar",
+            "name": "Centurion",
+            "role": "Anti-Swarm Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armzeus",
+            "name": "Welder",
+            "role": "Assault Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfboy",
+            "name": "Fatboy",
+            "role": "Heavy Plasma Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armmar",
+            "name": "Marauder",
+            "role": "Amphibious Assault Mech",
+            "category": "bots"
+          },
+          {
+            "slug": "armvang",
+            "name": "Vanguard",
+            "role": "All-Terrain Heavy Plasma Cannon",
+            "category": "bots"
+          }
+        ],
+        "note": "Tempo gewinnt Trades gegen Support-Units, verliert aber bei frontalem DPS-Check."
+      }
+    },
+    {
+      "name": "Decoy Commander",
+      "slug": "leg-decoy-commander",
+      "type": "Bots",
+      "shortRole": "Decoy Commander",
+      "description": "The Decoy Commander is a fake replica of your actual Legion Commander. It can build basic Tech 1 structures, including landmines, and provides supplemental build power at the front.\n\nUse it to confuse and bait your opponent into revealing their forces or wasting firepower on the wrong target. While not as powerful as a true commander, it serves as a valuable psychological and tactical tool.\n",
+      "image": "/images/units/leg-decoy-commander.png",
+      "dps": null,
+      "health": 3700,
+      "speed": 38,
+      "range": 300,
+      "techLevel": 2,
+      "weapons": "Close Quarters Heat Ray / Underwater Torpedo Launcher / Disentegrator / Anti-Air Missle Launcher",
+      "counters": {
+        "strong": [
+          {
+            "slug": "armjeth",
+            "name": "Crossbow",
+            "role": "Amphibious Anti-air Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armrectr",
+            "name": "Lazarus",
+            "role": "Stealthy Rez / Repair / Reclaim Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfark",
+            "name": "Butler",
+            "role": "Fast Assist / Repair Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armaak",
+            "name": "Archangel",
+            "role": "Advanced Amphibious Anti-Air Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armmav",
+            "name": "Gunslinger",
+            "role": "Skirmish Bot. Auto-Repair. Range increases with experience",
+            "category": "bots"
+          }
+        ],
+        "weak": [
+          {
+            "slug": "armflea",
+            "name": "Tick",
+            "role": "Fast Scout Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armpw",
+            "name": "Pawn",
+            "role": "Fast Infantry Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armrock",
+            "name": "Rocketeer",
+            "role": "Rocket Bot - good vs. static defenses",
+            "category": "bots"
+          },
+          {
+            "slug": "armjeth",
+            "name": "Crossbow",
+            "role": "Amphibious Anti-air Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armham",
+            "name": "Mace",
+            "role": "Light Plasma Bot",
+            "category": "bots"
+          }
+        ],
+        "note": "Reine AA-Units nur bauen, wenn Air wirklich gespielt wird."
+      }
+    },
+    {
+      "name": "Hoplite",
+      "slug": "leg-fast-raider-bot",
+      "type": "Bots",
+      "shortRole": "Fast Raider Bot",
+      "description": "**The Hoplite** is a nimble raider bot engineered for speed and suppression. Outfitted with twin rapid-fire machine guns, it excels at harassing exposed units, pressuring undefended expansions, and catching slower targets off guard.\n\nIts agility makes it ideal for hit-and-run attacks, scouting enemy movements, or disrupting resource operations. While not built for prolonged combat, the Hoplite thrives on momentum and timing.\n\n**Best used for:** Fast raids, harassing constructors, chasing down retreating units  \n**Avoid:** Facing heavy armor, turrets, or AoE firepower head-on\n",
+      "image": "/images/units/leg-fast-raider-bot.png",
+      "dps": 240,
+      "health": 1780,
+      "speed": 84,
+      "range": 279,
+      "techLevel": 2,
+      "weapons": "Twin Rapid-Fire Machine Guns",
+      "counters": {
+        "strong": [
+          {
+            "slug": "armck",
+            "name": "Construction Bot",
+            "role": "Tech 1 Constructor",
+            "category": "bots"
+          },
+          {
+            "slug": "armaser",
+            "name": "Smuggler",
+            "role": "Radar Jammer Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armmark",
+            "name": "Compass",
+            "role": "Radar Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armspy",
+            "name": "Ghost",
+            "role": "Radar-Invisible Spy Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armack",
+            "name": "Advanced Construction Bot",
+            "role": "Tech 2 Constructor",
+            "category": "bots"
+          }
+        ],
+        "weak": [
+          {
+            "slug": "armwar",
+            "name": "Centurion",
+            "role": "Anti-Swarm Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armzeus",
+            "name": "Welder",
+            "role": "Assault Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfboy",
+            "name": "Fatboy",
+            "role": "Heavy Plasma Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armmar",
+            "name": "Marauder",
+            "role": "Amphibious Assault Mech",
+            "category": "bots"
+          },
+          {
+            "slug": "armvang",
+            "name": "Vanguard",
+            "role": "All-Terrain Heavy Plasma Cannon",
+            "category": "bots"
+          }
+        ],
+        "note": "Tempo gewinnt Trades gegen Support-Units, verliert aber bei frontalem DPS-Check."
+      }
+    },
+    {
+      "name": "Incinerator",
+      "slug": "leg-mobile-heavy-heat-ray",
+      "type": "Bots",
+      "shortRole": "(Barely) Mobile Heavy Heat Ray",
+      "description": "**The Incinerator** is a slow-moving weapon platform built around one core philosophy: obliteration through fire. Equipped with a sustained heavy heat ray, it melts through even the most fortified ground targets with brutal efficiency. \n\nDespite its overwhelming firepower and solid durability, the Incinerator crawls across the battlefield at a glacial pace, making it easy to kite, flank, or disable if not properly escorted. It excels when deployed behind a frontline or sieging hardened positions with supporting forces.\n\n**Best used for:** Breaking entrenched defenses, melting high-HP targets, area denial  \n**Avoid:** Operating without protection, chasing mobile enemies, overextending into open terrain\n",
+      "image": "/images/units/leg-mobile-heavy-heat-ray.png",
+      "dps": null,
+      "health": 9000,
+      "speed": 24,
+      "range": 725,
+      "techLevel": 2,
+      "weapons": "Heavy Ground-to-Ground Sustained Heat Ray",
+      "counters": {
+        "strong": [
+          {
+            "slug": "armham",
+            "name": "Mace",
+            "role": "Light Plasma Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfast",
+            "name": "Sprinter",
+            "role": "Fast Raider Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfido",
+            "name": "Hound",
+            "role": "Mortar / Skirmish Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armmav",
+            "name": "Gunslinger",
+            "role": "Skirmish Bot. Auto-Repair. Range increases with experience",
+            "category": "bots"
+          }
+        ],
+        "weak": [
+          {
+            "slug": "armrock",
+            "name": "Rocketeer",
+            "role": "Rocket Bot - good vs. static defenses",
+            "category": "bots"
+          },
+          {
+            "slug": "armsptk",
+            "name": "Recluse",
+            "role": "All-Terrain Rocket Spider",
+            "category": "bots"
+          },
+          {
+            "slug": "armsnipe",
+            "name": "Sharpshooter",
+            "role": "Sniper Bot",
+            "category": "bots"
+          }
+        ],
+        "note": "Tankige Frontline drückt Raum, wird aber von Range und Burst gekitet."
+      }
+    },
+    {
+      "name": "Infestor",
+      "slug": "leginfestor",
+      "type": "Bots",
+      "shortRole": "Infesting Spider Assault Bot",
+      "description": "**The Infestor** is a tier-2 stealth-capable support bot that doubles as a mobile constructor and short-range brawler. Equipped with a light heatray for close-quarters defense and the ability to reclaim, assist, and build in forward zones, it’s well-suited for behind-the-lines expansion or harassment.\n\nIts cloaked movement and decent durability allow it to infiltrate enemy areas, set up surprise defenses or reclaim operations, and skirmish with vulnerable units. Although not a frontline fighter, the Infestor can pack a punch in tight spaces when supported.\n\n**Best used for:** Stealth building, surprise fortification, reclaim and disrupt plays  \n**Avoid:** Heavy direct fire, detection fields, prolonged engagements without backup\n",
+      "image": "/images/units/leginfestor.png",
+      "dps": null,
+      "health": 1200,
+      "speed": 54,
+      "range": 300,
+      "techLevel": 2,
+      "weapons": "Close-Quarters Light Heat Ray\n",
+      "counters": {
+        "strong": [
+          {
+            "slug": "armzeus",
+            "name": "Welder",
+            "role": "Assault Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfboy",
+            "name": "Fatboy",
+            "role": "Heavy Plasma Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armmar",
+            "name": "Marauder",
+            "role": "Amphibious Assault Mech",
+            "category": "bots"
+          },
+          {
+            "slug": "armvang",
+            "name": "Vanguard",
+            "role": "All-Terrain Heavy Plasma Cannon",
+            "category": "bots"
+          },
+          {
+            "slug": "armbanth",
+            "name": "Titan",
+            "role": "Assault Mech",
+            "category": "bots"
+          }
+        ],
+        "weak": [
+          {
+            "slug": "armflea",
+            "name": "Tick",
+            "role": "Fast Scout Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armpw",
+            "name": "Pawn",
+            "role": "Fast Infantry Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfast",
+            "name": "Sprinter",
+            "role": "Fast Raider Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfark",
+            "name": "Butler",
+            "role": "Fast Assist / Repair Bot",
+            "category": "bots"
+          }
+        ],
+        "note": "Range-Control ist stark, aber fragile Skirmisher kippen bei Flanks."
+      }
+    },
+    {
+      "name": "Phalanx",
+      "slug": "leg-shielded-riot-defence-bot",
+      "type": "Bots",
+      "shortRole": "Shielded Riot Defence Bot",
+      "description": "**The Phalanx** is a front-line riot bot engineered to control chokepoints and hold the line under pressure. Equipped with a heavy blast cannon and reinforced by a built-in energy shield, it excels at repelling swarm attacks, absorbing early volleys, and disrupting tightly-packed enemy formations.\n\nThough slower than most frontline bots, its durability and area denial make it an ideal anchor in mixed compositions. When backed by artillery or ranged fire support, the Phalanx becomes a wall that is difficult to break — but vulnerable if isolated or outmaneuvered.\n\n**Best used for:** Holding choke points, protecting vulnerable units, stopping light rushes  \n**Avoid:** Being flanked, outranged by siege units, or left unsupported in open terrain\n",
+      "image": "/images/units/leg-shielded-riot-defence-bot.png",
+      "dps": 105,
+      "health": 3350,
+      "speed": 50,
+      "range": 300,
+      "techLevel": 2,
+      "weapons": "Medium Blast Riot Cannon",
+      "counters": {
+        "strong": [
+          {
+            "slug": "armzeus",
+            "name": "Welder",
+            "role": "Assault Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfboy",
+            "name": "Fatboy",
+            "role": "Heavy Plasma Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armmar",
+            "name": "Marauder",
+            "role": "Amphibious Assault Mech",
+            "category": "bots"
+          },
+          {
+            "slug": "armvang",
+            "name": "Vanguard",
+            "role": "All-Terrain Heavy Plasma Cannon",
+            "category": "bots"
+          },
+          {
+            "slug": "armbanth",
+            "name": "Titan",
+            "role": "Assault Mech",
+            "category": "bots"
+          }
+        ],
+        "weak": [
+          {
+            "slug": "armflea",
+            "name": "Tick",
+            "role": "Fast Scout Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armpw",
+            "name": "Pawn",
+            "role": "Fast Infantry Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfast",
+            "name": "Sprinter",
+            "role": "Fast Raider Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfark",
+            "name": "Butler",
+            "role": "Fast Assist / Repair Bot",
+            "category": "bots"
+          }
+        ],
+        "note": "Range-Control ist stark, aber fragile Skirmisher kippen bei Flanks."
+      }
+    },
+    {
+      "name": "Snapper",
+      "slug": "leg-amphibious-screwdrive-bomb",
+      "type": "Bots",
+      "shortRole": "Amphibious Screwdrive Bomb",
+      "description": "**The Snapper** is a high-speed amphibious suicide unit designed to slip through enemy lines and detonate directly on priority targets. With its screwdrive propulsion system, it navigates land and water with ease, making it a flexible and terrifying threat from multiple fronts.\n\nThough fragile and unarmed in the traditional sense, the Snapper delivers a devastating self-destruction blast capable of crippling clusters of units or obliterating static defenses. Best used in swarms or flanking maneuvers to punch holes in fortified positions.\n\n**Best used for:** Ambushing static defenses, cracking fortified lines, destroying high-value targets  \n**Avoid:** Being intercepted by fast units or prematurely detonated by area-of-effect fire\n",
+      "image": "/images/units/leg-amphibious-screwdrive-bomb.png",
+      "dps": 2000,
+      "health": 550,
+      "speed": 81,
+      "range": 80,
+      "techLevel": 2,
+      "weapons": "Self-Destruction",
+      "counters": {
+        "strong": [
+          {
+            "slug": "armck",
+            "name": "Construction Bot",
+            "role": "Tech 1 Constructor",
+            "category": "bots"
+          },
+          {
+            "slug": "armaser",
+            "name": "Smuggler",
+            "role": "Radar Jammer Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armmark",
+            "name": "Compass",
+            "role": "Radar Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armspy",
+            "name": "Ghost",
+            "role": "Radar-Invisible Spy Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armack",
+            "name": "Advanced Construction Bot",
+            "role": "Tech 2 Constructor",
+            "category": "bots"
+          }
+        ],
+        "weak": [
+          {
+            "slug": "armwar",
+            "name": "Centurion",
+            "role": "Anti-Swarm Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armzeus",
+            "name": "Welder",
+            "role": "Assault Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfboy",
+            "name": "Fatboy",
+            "role": "Heavy Plasma Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armmar",
+            "name": "Marauder",
+            "role": "Amphibious Assault Mech",
+            "category": "bots"
+          },
+          {
+            "slug": "armvang",
+            "name": "Vanguard",
+            "role": "All-Terrain Heavy Plasma Cannon",
+            "category": "bots"
+          }
+        ],
+        "note": "Tempo gewinnt Trades gegen Support-Units, verliert aber bei frontalem DPS-Check."
+      }
+    },
+    {
+      "name": "Telchine",
+      "slug": "leg-advanced-amphibious-assault-bot",
+      "type": "Bots",
+      "shortRole": "Advanced Amphibious Assault Bot / Coast Guard",
+      "description": "**The Telchine** is a versatile amphibious assault bot engineered for shoreline control and underwater skirmishes. Equipped with a cleansing heat ray for ground targets and a depth-charge launcher for submerged threats, it is a natural predator in coastal zones and chokepoints.\n\nWith solid armor and strong all-terrain mobility, the Telchine excels at leading beachheads, hunting underwater units, or supporting amphibious pushes. Its adaptability makes it a valuable asset wherever land meets sea.\n\n**Best used for:** Shoreline control, anti-sub operations, hybrid land/sea assaults  \n**Avoid:** Prolonged duels with dedicated long-range or airborne units\n",
+      "image": "/images/units/leg-advanced-amphibious-assault-bot.png",
+      "dps": null,
+      "health": 2750,
+      "speed": null,
+      "range": null,
+      "techLevel": 2,
+      "weapons": "Heavy Ground-to-Ground Cleansing Heat Ray / Depth-Charge Launcher",
+      "counters": {
+        "strong": [
+          {
+            "slug": "armzeus",
+            "name": "Welder",
+            "role": "Assault Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfboy",
+            "name": "Fatboy",
+            "role": "Heavy Plasma Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armmar",
+            "name": "Marauder",
+            "role": "Amphibious Assault Mech",
+            "category": "bots"
+          },
+          {
+            "slug": "armvang",
+            "name": "Vanguard",
+            "role": "All-Terrain Heavy Plasma Cannon",
+            "category": "bots"
+          },
+          {
+            "slug": "armbanth",
+            "name": "Titan",
+            "role": "Assault Mech",
+            "category": "bots"
+          }
+        ],
+        "weak": [
+          {
+            "slug": "armflea",
+            "name": "Tick",
+            "role": "Fast Scout Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armpw",
+            "name": "Pawn",
+            "role": "Fast Infantry Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfast",
+            "name": "Sprinter",
+            "role": "Fast Raider Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfark",
+            "name": "Butler",
+            "role": "Fast Assist / Repair Bot",
+            "category": "bots"
+          }
+        ],
+        "note": "Range-Control ist stark, aber fragile Skirmisher kippen bei Flanks."
+      }
+    },
+    {
+      "name": "Thanatos",
+      "slug": "leg-salvo-rocket-bot",
+      "type": "Bots",
+      "shortRole": "Salvo Rocket Bot",
+      "description": "**The Thanatos** is a tier-2 rocket bot specializing in long-range area suppression. Fitted with a high-arc Catapult Rocket system, it delivers salvos that saturate enemy positions from a safe distance, making it ideal for breaking entrenched defenses or softening up vehicle columns before an assault.\n\nUnlike direct-fire skirmishers, Thanatos thrives behind the frontlines — protected by tanks or terrain — where it can rain destruction with impunity. Its slow speed and minimal armor make it vulnerable to fast flanks or direct retaliation, so smart positioning and screen units are key.\n\n**Best used for:** Sieging static defenses, supporting frontal pushes, denying choke points  \n**Avoid:** Operating unsupported, direct line-of-sight engagements, ambushes by fast units\n",
+      "image": "/images/units/leg-salvo-rocket-bot.png",
+      "dps": 100,
+      "health": 1200,
+      "speed": 50,
+      "range": 1200,
+      "techLevel": 2,
+      "weapons": "Catapult Rockets",
+      "counters": {
+        "strong": [
+          {
+            "slug": "armck",
+            "name": "Construction Bot",
+            "role": "Tech 1 Constructor",
+            "category": "bots"
+          },
+          {
+            "slug": "armaser",
+            "name": "Smuggler",
+            "role": "Radar Jammer Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armmark",
+            "name": "Compass",
+            "role": "Radar Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armspy",
+            "name": "Ghost",
+            "role": "Radar-Invisible Spy Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armack",
+            "name": "Advanced Construction Bot",
+            "role": "Tech 2 Constructor",
+            "category": "bots"
+          }
+        ],
+        "weak": [
+          {
+            "slug": "armwar",
+            "name": "Centurion",
+            "role": "Anti-Swarm Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armzeus",
+            "name": "Welder",
+            "role": "Assault Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfboy",
+            "name": "Fatboy",
+            "role": "Heavy Plasma Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armmar",
+            "name": "Marauder",
+            "role": "Amphibious Assault Mech",
+            "category": "bots"
+          },
+          {
+            "slug": "armvang",
+            "name": "Vanguard",
+            "role": "All-Terrain Heavy Plasma Cannon",
+            "category": "bots"
+          }
+        ],
+        "note": "Tempo gewinnt Trades gegen Support-Units, verliert aber bei frontalem DPS-Check."
+      }
+    },
+    {
+      "name": "Boreas",
+      "slug": "leg-stealthy-mobile-rocket-launcher",
+      "type": "Vehicles",
+      "shortRole": "Stealthy Mobile Rocket Launcher",
+      "description": "**The Boreas** is a stealth-enabled, long-range rocket launcher designed to devastate enemy positions without ever revealing its location. Equipped with a high-trajectory starburst rocket system, it delivers powerful indirect fire from extreme distances, striking targets before they can respond.\n\nThanks to its stealth capabilities, the Boreas excels at hit-and-run bombardments, ambushing static defenses, and harassing key infrastructure — all while remaining off enemy radar. It thrives when used in combination with forward scouts or radar units.\n\n**Best used for:** Stealthy fire support, softening defenses, long-range harassment  \n**Avoid:** Close-range encounters, AoE retaliation, operating without vision support\n",
+      "image": "/images/units/leg-stealthy-mobile-rocket-launcher.png",
+      "dps": 105,
+      "health": 1220,
+      "speed": 33,
+      "range": 1300,
+      "techLevel": 2,
+      "weapons": "Heavy Long-Range Ground-to-Ground High-Trajectory Starburst Rocket Launcher",
+      "counters": {
+        "strong": [
+          {
+            "slug": "armck",
+            "name": "Construction Bot",
+            "role": "Tech 1 Constructor",
+            "category": "bots"
+          },
+          {
+            "slug": "armaser",
+            "name": "Smuggler",
+            "role": "Radar Jammer Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armmark",
+            "name": "Compass",
+            "role": "Radar Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armspy",
+            "name": "Ghost",
+            "role": "Radar-Invisible Spy Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armack",
+            "name": "Advanced Construction Bot",
+            "role": "Tech 2 Constructor",
+            "category": "bots"
+          }
+        ],
+        "weak": [
+          {
+            "slug": "armwar",
+            "name": "Centurion",
+            "role": "Anti-Swarm Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armzeus",
+            "name": "Welder",
+            "role": "Assault Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfboy",
+            "name": "Fatboy",
+            "role": "Heavy Plasma Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armmar",
+            "name": "Marauder",
+            "role": "Amphibious Assault Mech",
+            "category": "bots"
+          },
+          {
+            "slug": "armvang",
+            "name": "Vanguard",
+            "role": "All-Terrain Heavy Plasma Cannon",
+            "category": "bots"
+          }
+        ],
+        "note": "Tempo gewinnt Trades gegen Support-Units, verliert aber bei frontalem DPS-Check."
+      }
+    },
+    {
+      "name": "Charon",
+      "slug": "leg-anti-air-minigun-truck",
+      "type": "Vehicles",
+      "shortRole": "Anti-Air Minigun Truck",
+      "description": "**The Charon** is a rugged anti-air truck built to shred enemy aircraft with a stream of high-velocity minigun fire. Its extended air detection range and focused firepower make it a crucial escort for convoys and mobile armies vulnerable to air raids.\n\nWhile it lacks the durability and versatility of dedicated front-line units, the Charon’s high rate of fire and decent mobility allow it to reposition quickly and deny airspace effectively — as long as it’s not left isolated.\n\n**Best used for:** Defending pushes from air attacks, escorting valuable units  \n**Avoid:** Engaging ground forces or leading the charge — it’s not built for it\n",
+      "image": "/images/units/leg-anti-air-minigun-truck.png",
+      "dps": 468,
+      "health": 2700,
+      "speed": 70,
+      "range": 800,
+      "techLevel": 2,
+      "weapons": "Heavy Anti-Air Gatling Gun",
+      "counters": {
+        "strong": [
+          {
+            "slug": "armjeth",
+            "name": "Crossbow",
+            "role": "Amphibious Anti-air Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armrectr",
+            "name": "Lazarus",
+            "role": "Stealthy Rez / Repair / Reclaim Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfark",
+            "name": "Butler",
+            "role": "Fast Assist / Repair Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armaak",
+            "name": "Archangel",
+            "role": "Advanced Amphibious Anti-Air Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armmav",
+            "name": "Gunslinger",
+            "role": "Skirmish Bot. Auto-Repair. Range increases with experience",
+            "category": "bots"
+          }
+        ],
+        "weak": [
+          {
+            "slug": "armflea",
+            "name": "Tick",
+            "role": "Fast Scout Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armpw",
+            "name": "Pawn",
+            "role": "Fast Infantry Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armrock",
+            "name": "Rocketeer",
+            "role": "Rocket Bot - good vs. static defenses",
+            "category": "bots"
+          },
+          {
+            "slug": "armjeth",
+            "name": "Crossbow",
+            "role": "Amphibious Anti-air Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armham",
+            "name": "Mace",
+            "role": "Light Plasma Bot",
+            "category": "bots"
+          }
+        ],
+        "note": "Reine AA-Units nur bauen, wenn Air wirklich gespielt wird."
+      }
+    },
+    {
+      "name": "Cleaver",
+      "slug": "leg-mobile-cluster-artillery-vehicle",
+      "type": "Vehicles",
+      "shortRole": "Mobile Cluster Artillery Vehicle",
+      "description": "**The Cleaver** is a mobile cluster artillery vehicle built to saturate enemy positions with explosive fragment shells. Unlike traditional precision artillery, the Cleaver prioritizes wide-area suppression over accuracy—its salvos deal heavy area damage, making it ideal for breaking up entrenched formations or swarms.\n\nThough lightly armored and vulnerable when caught alone, its long range and splash potential make it an effective support piece when used behind frontlines. Terrain-aware commanders can exploit its mobility to reposition frequently and avoid counter-battery fire.\n\n**Best used for:** Area denial, softening clustered enemies, supporting frontal pushes  \n**Avoid:** Direct confrontation, fast raiders, or air strikes\n",
+      "image": "/images/units/leg-mobile-cluster-artillery-vehicle.png",
+      "dps": 38,
+      "health": 1250,
+      "speed": 44,
+      "range": 930,
+      "techLevel": 2,
+      "weapons": "Long-Range Ground-to-Ground Plasma Cannon",
+      "counters": {
+        "strong": [
+          {
+            "slug": "armck",
+            "name": "Construction Bot",
+            "role": "Tech 1 Constructor",
+            "category": "bots"
+          },
+          {
+            "slug": "armaser",
+            "name": "Smuggler",
+            "role": "Radar Jammer Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armmark",
+            "name": "Compass",
+            "role": "Radar Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armspy",
+            "name": "Ghost",
+            "role": "Radar-Invisible Spy Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armack",
+            "name": "Advanced Construction Bot",
+            "role": "Tech 2 Constructor",
+            "category": "bots"
+          }
+        ],
+        "weak": [
+          {
+            "slug": "armwar",
+            "name": "Centurion",
+            "role": "Anti-Swarm Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armzeus",
+            "name": "Welder",
+            "role": "Assault Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfboy",
+            "name": "Fatboy",
+            "role": "Heavy Plasma Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armmar",
+            "name": "Marauder",
+            "role": "Amphibious Assault Mech",
+            "category": "bots"
+          },
+          {
+            "slug": "armvang",
+            "name": "Vanguard",
+            "role": "All-Terrain Heavy Plasma Cannon",
+            "category": "bots"
+          }
+        ],
+        "note": "Tempo gewinnt Trades gegen Support-Units, verliert aber bei frontalem DPS-Check."
+      }
+    },
+    {
+      "name": "Gladiator",
+      "slug": "leg-medium-burst-fire-skirmisher-tank",
+      "type": "Vehicles",
+      "shortRole": "Medium Burst-Fire Skirmisher Truck",
+      "description": "**The Gladiator** is a mid-weight skirmisher tank equipped with a burst-fire plasma cannon, delivering quick volleys of damage before repositioning. With a solid mix of range, firepower, and mobility, it thrives in hit-and-run tactics and prolonged trades.\n\nIts burst nature allows it to punish exposed units before slipping out of retaliation range, especially when microed well. Though not the toughest on the field, a line of Gladiators can steadily erode enemy forces while staying just out of reach.\n\n**Best used for:** Mid-range engagements, flanking formations, sustained pressure  \n**Avoid:** Soaking frontline damage — pair with tanks for protection\n",
+      "image": "/images/units/leg-medium-burst-fire-skirmisher-tank.png",
+      "dps": 105,
+      "health": 2500,
+      "speed": 65,
+      "range": 600,
+      "techLevel": 2,
+      "weapons": "Heavy Rotary Plasma Cannon",
+      "counters": {
+        "strong": [
+          {
+            "slug": "armzeus",
+            "name": "Welder",
+            "role": "Assault Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfboy",
+            "name": "Fatboy",
+            "role": "Heavy Plasma Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armmar",
+            "name": "Marauder",
+            "role": "Amphibious Assault Mech",
+            "category": "bots"
+          },
+          {
+            "slug": "armvang",
+            "name": "Vanguard",
+            "role": "All-Terrain Heavy Plasma Cannon",
+            "category": "bots"
+          },
+          {
+            "slug": "armbanth",
+            "name": "Titan",
+            "role": "Assault Mech",
+            "category": "bots"
+          }
+        ],
+        "weak": [
+          {
+            "slug": "armflea",
+            "name": "Tick",
+            "role": "Fast Scout Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armpw",
+            "name": "Pawn",
+            "role": "Fast Infantry Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfast",
+            "name": "Sprinter",
+            "role": "Fast Raider Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfark",
+            "name": "Butler",
+            "role": "Fast Assist / Repair Bot",
+            "category": "bots"
+          }
+        ],
+        "note": "Range-Control ist stark, aber fragile Skirmisher kippen bei Flanks."
+      }
+    },
+    {
+      "name": "Hera",
+      "slug": "legavantinuke",
+      "type": "Vehicles",
+      "shortRole": "Mobile Anti-nuke Vehicle",
+      "description": "**The Hera** is a highly specialized mobile platform designed to intercept and neutralize intercontinental ballistic missiles (ICBMs). With its long-range anti-nuke launcher, it offers critical last-line defense against devastating enemy superweapons.\n\nThough lightly armored and not meant for frontline duty, Hera can be repositioned to cover high-value targets or newly established forward bases. Its presence alone can force opponents to reconsider their strategic missile usage.\n\n**Best used for:** Denying ICBM strikes, protecting key infrastructure, supplementing static anti-nuke coverage  \n**Avoid:** All direct combat — this unit exists solely to stop nukes\n",
+      "image": "/images/units/legavantinuke.png",
+      "dps": null,
+      "health": 870,
+      "speed": 51,
+      "range": 1750,
+      "techLevel": 2,
+      "weapons": "ICBM Intercepting Missle Launcher",
+      "counters": {
+        "strong": [
+          {
+            "slug": "armck",
+            "name": "Construction Bot",
+            "role": "Tech 1 Constructor",
+            "category": "bots"
+          },
+          {
+            "slug": "armaser",
+            "name": "Smuggler",
+            "role": "Radar Jammer Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armmark",
+            "name": "Compass",
+            "role": "Radar Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armspy",
+            "name": "Ghost",
+            "role": "Radar-Invisible Spy Bot",
+            "category": "bots"
+          }
+        ],
+        "weak": [
+          {
+            "slug": "armwar",
+            "name": "Centurion",
+            "role": "Anti-Swarm Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armzeus",
+            "name": "Welder",
+            "role": "Assault Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfboy",
+            "name": "Fatboy",
+            "role": "Heavy Plasma Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armmar",
+            "name": "Marauder",
+            "role": "Amphibious Assault Mech",
+            "category": "bots"
+          }
+        ],
+        "note": "Solider Generalist: nach Map und Micro entscheiden."
+      }
+    },
+    {
+      "name": "Inferno",
+      "slug": "leg-lrbf-napalm-artillery-vehicle",
+      "type": "Vehicles",
+      "shortRole": "Long-Range Burst-Fire Napalm Artillery Vehicle",
+      "description": "**The Inferno** is a long-range burst-fire artillery vehicle that rains fiery devastation across wide areas of the battlefield. Armed with triple napalm cannons, it blankets zones in lingering flames, disrupting enemy formations and softening defenses from afar.\n\nIts fire-based payload excels at area denial, making it ideal for locking down chokepoints, disrupting build operations, or flushing enemies out of cover. Though fragile up close and slow to reposition, it becomes a nightmare when left unchecked in the rear line.\n\n**Best used for:** Area denial, softening entrenched positions, supporting sieges  \n**Avoid:** Close-quarters ambushes or front-line exposure — keep it shielded and stationary\n",
+      "image": "/images/units/leg-lrbf-napalm-artillery-vehicle.png",
+      "dps": 30,
+      "health": 3650,
+      "speed": 38,
+      "range": 1100,
+      "techLevel": 2,
+      "weapons": "Heavy Burst-Fire Napalm Artillery Tri-Cannons",
+      "counters": {
+        "strong": [
+          {
+            "slug": "armzeus",
+            "name": "Welder",
+            "role": "Assault Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfboy",
+            "name": "Fatboy",
+            "role": "Heavy Plasma Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armmar",
+            "name": "Marauder",
+            "role": "Amphibious Assault Mech",
+            "category": "bots"
+          },
+          {
+            "slug": "armvang",
+            "name": "Vanguard",
+            "role": "All-Terrain Heavy Plasma Cannon",
+            "category": "bots"
+          },
+          {
+            "slug": "armbanth",
+            "name": "Titan",
+            "role": "Assault Mech",
+            "category": "bots"
+          }
+        ],
+        "weak": [
+          {
+            "slug": "armflea",
+            "name": "Tick",
+            "role": "Fast Scout Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armpw",
+            "name": "Pawn",
+            "role": "Fast Infantry Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfast",
+            "name": "Sprinter",
+            "role": "Fast Raider Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfark",
+            "name": "Butler",
+            "role": "Fast Assist / Repair Bot",
+            "category": "bots"
+          }
+        ],
+        "note": "Range-Control ist stark, aber fragile Skirmisher kippen bei Flanks."
+      }
+    },
+    {
+      "name": "Medusa",
+      "slug": "leg-hlr-salvo-rocket-tank",
+      "type": "Vehicles",
+      "shortRole": "Heavy Long-Range Salvo Rocket Tank",
+      "description": "**The Medusa** is a heavy rocket artillery tank built for overwhelming firepower and saturation bombardment. Firing a deadly volley of hexaburst homing rockets, it blankets enemy positions with sustained explosive force, making it ideal for softening up entrenched defenses before an assault.\n\nWhile not stealthy like the Boreas, the Medusa trades subtlety for raw area denial. Its salvos can break formations, punish static build-ups, and force enemies to relocate. However, it requires vision support and protection due to its slow speed and lack of close-range defenses.\n\n**Best used for:** Siege support, zone suppression, overwhelming static defenses  \n**Avoid:** Isolation, fast flankers, or pushing without a screen of frontline units\n",
+      "image": "/images/units/leg-hlr-salvo-rocket-tank.png",
+      "dps": 250,
+      "health": 3000,
+      "speed": 39,
+      "range": 950,
+      "techLevel": 2,
+      "weapons": "Hexaburst Homing Siege Rockets",
+      "counters": {
+        "strong": [
+          {
+            "slug": "armck",
+            "name": "Construction Bot",
+            "role": "Tech 1 Constructor",
+            "category": "bots"
+          },
+          {
+            "slug": "armaser",
+            "name": "Smuggler",
+            "role": "Radar Jammer Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armmark",
+            "name": "Compass",
+            "role": "Radar Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armspy",
+            "name": "Ghost",
+            "role": "Radar-Invisible Spy Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armack",
+            "name": "Advanced Construction Bot",
+            "role": "Tech 2 Constructor",
+            "category": "bots"
+          }
+        ],
+        "weak": [
+          {
+            "slug": "armwar",
+            "name": "Centurion",
+            "role": "Anti-Swarm Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armzeus",
+            "name": "Welder",
+            "role": "Assault Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfboy",
+            "name": "Fatboy",
+            "role": "Heavy Plasma Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armmar",
+            "name": "Marauder",
+            "role": "Amphibious Assault Mech",
+            "category": "bots"
+          },
+          {
+            "slug": "armvang",
+            "name": "Vanguard",
+            "role": "All-Terrain Heavy Plasma Cannon",
+            "category": "bots"
+          }
+        ],
+        "note": "Tempo gewinnt Trades gegen Support-Units, verliert aber bei frontalem DPS-Check."
+      }
+    },
+    {
+      "name": "Prometheus",
+      "slug": "leg-heavy-assault-heatray-tank",
+      "type": "Vehicles",
+      "shortRole": "Heavy Assault Heatray Tank",
+      "description": "**The Prometheus** is a frontline juggernaut designed to break through enemy lines with overwhelming close-range firepower. Armed with a devastating cleansing heat ray and reinforced with heavy armor, it thrives in brutal brawls and base assaults.\n\nIts high damage output and durability make it perfect for leading charges, drawing fire, and melting clustered defenses. While it's vulnerable to kiting or air strikes, few ground units can stand toe-to-toe with it in a slugfest.\n\n**Best used for:** Frontline pushes, base-breaking, absorbing damage  \n**Avoid:** Long-range duels, air swarms, or open flanks without support\n",
+      "image": "/images/units/leg-heavy-assault-heatray-tank.png",
+      "dps": null,
+      "health": 7700,
+      "speed": 51,
+      "range": 450,
+      "techLevel": 2,
+      "weapons": "Heavy Ground-to-Ground Cleansing Heat Ray",
+      "counters": {
+        "strong": [
+          {
+            "slug": "armham",
+            "name": "Mace",
+            "role": "Light Plasma Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfast",
+            "name": "Sprinter",
+            "role": "Fast Raider Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfido",
+            "name": "Hound",
+            "role": "Mortar / Skirmish Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armmav",
+            "name": "Gunslinger",
+            "role": "Skirmish Bot. Auto-Repair. Range increases with experience",
+            "category": "bots"
+          }
+        ],
+        "weak": [
+          {
+            "slug": "armrock",
+            "name": "Rocketeer",
+            "role": "Rocket Bot - good vs. static defenses",
+            "category": "bots"
+          },
+          {
+            "slug": "armsptk",
+            "name": "Recluse",
+            "role": "All-Terrain Rocket Spider",
+            "category": "bots"
+          },
+          {
+            "slug": "armsnipe",
+            "name": "Sharpshooter",
+            "role": "Sniper Bot",
+            "category": "bots"
+          }
+        ],
+        "note": "Tankige Frontline drückt Raum, wird aber von Range und Burst gekitet."
+      }
+    },
+    {
+      "name": "Quickshot",
+      "slug": "leg-fast-burst-fire-raiding-vehicle",
+      "type": "Vehicles",
+      "shortRole": "Fast Burst-Fire Raiding Vehicle",
+      "description": "**The Quickshot** is a high-speed burst-fire raiding vehicle designed for aggressive flanking and harassment. Armed with twin plasma cannons that fire in rapid bursts, it can quickly deal significant damage before darting out of range, making it ideal for hit-and-run tactics.\n\nWith excellent mobility and decent vision, the Quickshot excels at scouting, chasing down retreating units, and disrupting isolated targets. However, its light armor and short range make it vulnerable if it overcommits or gets caught in prolonged engagements.\n\n**Best used for:** Ambushes, skirmishing, flanking soft targets  \n**Avoid:** Head-on duels, static defenses, concentrated fire\n",
+      "image": "/images/units/leg-fast-burst-fire-raiding-vehicle.png",
+      "dps": 120,
+      "health": 970,
+      "speed": 135,
+      "range": 240,
+      "techLevel": 2,
+      "weapons": "Two-Round Burst Fire Plasma Cannon",
+      "counters": {
+        "strong": [
+          {
+            "slug": "armck",
+            "name": "Construction Bot",
+            "role": "Tech 1 Constructor",
+            "category": "bots"
+          },
+          {
+            "slug": "armaser",
+            "name": "Smuggler",
+            "role": "Radar Jammer Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armmark",
+            "name": "Compass",
+            "role": "Radar Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armspy",
+            "name": "Ghost",
+            "role": "Radar-Invisible Spy Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armack",
+            "name": "Advanced Construction Bot",
+            "role": "Tech 2 Constructor",
+            "category": "bots"
+          }
+        ],
+        "weak": [
+          {
+            "slug": "armwar",
+            "name": "Centurion",
+            "role": "Anti-Swarm Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armzeus",
+            "name": "Welder",
+            "role": "Assault Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfboy",
+            "name": "Fatboy",
+            "role": "Heavy Plasma Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armmar",
+            "name": "Marauder",
+            "role": "Amphibious Assault Mech",
+            "category": "bots"
+          },
+          {
+            "slug": "armvang",
+            "name": "Vanguard",
+            "role": "All-Terrain Heavy Plasma Cannon",
+            "category": "bots"
+          }
+        ],
+        "note": "Tempo gewinnt Trades gegen Support-Units, verliert aber bei frontalem DPS-Check."
+      }
+    },
+    {
+      "name": "Triton",
+      "slug": "leg-heavy-convertible-tank-boat",
+      "type": "Vehicles",
+      "shortRole": "Heavy Convertible Tank / Boat",
+      "description": "**The Triton** is a heavy, amphibious assault unit capable of seamlessly transitioning between land and sea combat. Armed with a powerful gauss cannon and thick armor plating, it excels at spearheading assaults across coastal lines and river crossings.\n\nIts unique mobility allows it to pressure enemy defenses in places where traditional tanks or ships fall short — whether rolling across beaches or surfacing in unexpected naval zones. Though not the fastest, its versatility and staying power make it a frontline juggernaut.\n\n**Best used for:** Amphibious assaults, holding beachheads, hybrid land/sea pushes  \n**Avoid:** Swarms of air units or being left without support — it's strong, not invincible\n",
+      "image": "/images/units/leg-heavy-convertible-tank-boat.png",
+      "dps": 235,
+      "health": 3500,
+      "speed": null,
+      "range": 550,
+      "techLevel": 2,
+      "weapons": "Medium Ground-to-Ground Gauss Cannon",
+      "counters": {
+        "strong": [
+          {
+            "slug": "armck",
+            "name": "Construction Bot",
+            "role": "Tech 1 Constructor",
+            "category": "bots"
+          },
+          {
+            "slug": "armaser",
+            "name": "Smuggler",
+            "role": "Radar Jammer Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armmark",
+            "name": "Compass",
+            "role": "Radar Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armspy",
+            "name": "Ghost",
+            "role": "Radar-Invisible Spy Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armack",
+            "name": "Advanced Construction Bot",
+            "role": "Tech 2 Constructor",
+            "category": "bots"
+          }
+        ],
+        "weak": [
+          {
+            "slug": "armwar",
+            "name": "Centurion",
+            "role": "Anti-Swarm Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armzeus",
+            "name": "Welder",
+            "role": "Assault Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armfboy",
+            "name": "Fatboy",
+            "role": "Heavy Plasma Bot",
+            "category": "bots"
+          },
+          {
+            "slug": "armmar",
+            "name": "Marauder",
+            "role": "Amphibious Assault Mech",
+            "category": "bots"
+          },
+          {
+            "slug": "armvang",
+            "name": "Vanguard",
+            "role": "All-Terrain Heavy Plasma Cannon",
+            "category": "bots"
+          }
+        ],
+        "note": "Tempo gewinnt Trades gegen Support-Units, verliert aber bei frontalem DPS-Check."
+      }
+    }
+  ]
+}
